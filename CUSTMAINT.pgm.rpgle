@@ -6,7 +6,7 @@ dcl-s customerId int(10);
 dcl-s customerName char(30);
 
 customerId = 2001;
-customerName = 'Ola8';
+customerName = 'OLA10';
 
 dsply ('Customer ID: ' + %char(customerId));
 dsply ('Customer: ' + %trim(customerName));
